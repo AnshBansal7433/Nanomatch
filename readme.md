@@ -295,5 +295,3 @@ The NanoMatch engine was profiled for 1,000,000 orders using Intel VTune Profile
 ## Author
 
 **Ansh Bansal**
-
-  
